@@ -79,7 +79,13 @@ Somente `prototipo_aluno.py`. São sete TODOs, na ordem do guia.
 | `uv run --locked prototipo.py --posicao A --janela` | Abre o tabuleiro com chat | Sim |
 | `uv run --locked prototipo.py --posicao A` | Conversa pelo terminal | Sim |
 
-Os outros arquivos já estão prontos. Se quiser ler, `tabuleiro.py` tem as regras e o MinMax, `conversa.py` cuida da conversa e `janela.py` desenha o tabuleiro.
+O resto já está pronto:
+
+| Onde | O que tem |
+|---|---|
+| `prototipo.py` | Os comandos que você roda |
+| `apoio/` | Regras do xadrez, MinMax, conversa e verificações |
+| `visualizacao/` | O tabuleiro com chat |
 
 ## Salve e entregue
 
