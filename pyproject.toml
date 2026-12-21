@@ -1,0 +1,18 @@
+[project]
+name = "langchain-intro-ia-aluno"
+version = "0.1.0"
+description = "Atividade individual de xadrez: agente ReAct com LangChain comparado ao MinMax"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "aigyminsper==0.3.9",
+    "chess>=1.11,<3",
+    "flask>=3,<4",
+    "langchain>=1,<2",
+    "langchain-openai>=1.1,<2",
+    "python-dotenv>=1,<2",
+    "pywebview>=5,<7",
+]
+
+[tool.uv]
+package = false
