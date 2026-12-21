@@ -1,6 +1,6 @@
 # Vale a pena pegar a torre?
 
-Nesta atividade individual, você programa um agente ReAct com LangChain. Ele joga xadrez de brancas: testa lances antes de jogar, explica o que recomenda e só age quando você manda. As pretas usam MinMax, que já está pronto.
+Nesta atividade individual, você programa um agente ReAct com LangChain. Ele joga xadrez de brancas: testa lances antes de jogar, explica o que recomenda e só age quando você manda. Você é o olheiro: orienta e autoriza, mas também pode mover as brancas no tabuleiro, e o agente continua a partir da nova posição. As pretas usam MinMax, que já está pronto.
 
 **[Abra o guia da atividade](https://miqueias-ayron.github.io/langchain-intro-ia/)**. Ele explica cada passo, com exemplos e links. Este README cuida só da instalação.
 
