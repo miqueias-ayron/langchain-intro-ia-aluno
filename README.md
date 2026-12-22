@@ -78,6 +78,7 @@ Somente `prototipo_aluno.py`. São sete TODOs, na ordem do guia.
 | `uv run --locked prototipo.py --verificar tudo` | Confere os sete passos | Não |
 | `uv run --locked prototipo.py --posicao A --janela` | Abre o tabuleiro com chat | Sim |
 | `uv run --locked prototipo.py --posicao A` | Conversa pelo terminal | Sim |
+| `uv run --locked prototipo.py --arvore --posicao A` | Mostra os lances que o MinMax gera | Não |
 
 O resto já está pronto:
 
@@ -85,7 +86,7 @@ O resto já está pronto:
 |---|---|
 | `prototipo.py` | Os comandos que você roda |
 | `apoio/` | Regras do xadrez, MinMax, conversa e verificações |
-| `visualizacao/` | O tabuleiro com chat |
+| `visualizacao/` | O tabuleiro com chat e a árvore do MinMax |
 
 ## Salve e entregue
 
